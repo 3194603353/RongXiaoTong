@@ -1,0 +1,1 @@
+import{d as s,c as o,a as t,b as e,S as n,l,_ as d}from"./index-CGRILNhc.js";const r=s({__name:"knowledge",setup(c){return(p,a)=>(l(),o("div",null,[t(n),a[0]||(a[0]=e("div",{class:"simple-page"},[e("h1",null,"欢迎来到农业知识页面"),e("p",null,"这是农业知识占位页面。")],-1))]))}}),i=d(r,[["__scopeId","data-v-da7331cd"]]);export{i as default};

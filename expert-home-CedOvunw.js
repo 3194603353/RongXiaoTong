@@ -1,0 +1,1 @@
+import{d as o,c as r,b as t,l as n}from"./index-CGRILNhc.js";const s=o({__name:"expert-home",setup(a){return(l,e)=>(n(),r("div",null,[...e[0]||(e[0]=[t("h1",null,"Expert Home",-1),t("p",null,"Welcome to the expert dashboard.",-1)])]))}});export{s as default};

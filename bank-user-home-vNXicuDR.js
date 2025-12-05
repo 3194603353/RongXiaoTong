@@ -1,0 +1,1 @@
+import{B as a}from"./BankHeader-BC8aPOOQ.js";import{d as t,c as s,a as e,i as n,l as r,_ as c}from"./index-CGRILNhc.js";const _={class:"app-container"},p=t({__name:"bank-user-home",setup(d){return(m,i)=>{const o=n("router-view");return r(),s("div",_,[e(a),e(o)])}}}),f=c(p,[["__scopeId","data-v-6de6dd80"]]);export{f as default};

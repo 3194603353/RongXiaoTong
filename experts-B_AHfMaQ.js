@@ -1,0 +1,1 @@
+import{d as s,c as t,a as o,b as e,S as r,l as n,_ as p}from"./index-CGRILNhc.js";const l=s({__name:"experts",setup(c){return(_,a)=>(n(),t("div",null,[o(r),a[0]||(a[0]=e("div",{class:"simple-page"},[e("h1",null,"欢迎来到专家指导页面"),e("p",null,"这是专家指导占位页面。")],-1))]))}}),f=p(l,[["__scopeId","data-v-6aeb29ff"]]);export{f as default};
